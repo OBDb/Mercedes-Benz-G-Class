@@ -1,4 +1,4 @@
-command_id: 7E2.7EA.222001
+command_id: 7E2.7EA.222001|f=-2024
 test_cases:
 - expected_values:
     GCLASS_TIRE_FL_VSS: 0
